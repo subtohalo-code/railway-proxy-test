@@ -2,7 +2,8 @@
   "name": "railway-proxy-test",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "bun@1.2.0",
   "scripts": {
-    "start": "node index.js"
+    "start": "bun index.js"
   }
 }
