@@ -283,8 +283,8 @@ const server = http.createServer(async (req, res) => {
   });
 });
 
-server.listen(PORT, '0.0.0.0', () => {
-  console.log(`Polygate relay listening on 0.0.0.0:${PORT} (instance ${INSTANCE})`);
+server.listen(PORT, '::', () => {
+  console.log(`Polygate relay listening on [::]:${PORT} (instance ${INSTANCE})`);
 });
 
 process.on('SIGTERM', () => server.close(() => process.exit(0)));
